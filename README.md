@@ -28,7 +28,7 @@
 
 I build applications that scale, and I add AI only where it actually solves the problem.
 
-I'm a **Software Engineer at [Global Payments](https://globalpayments.com)**, delivering business applications on the Microsoft Power Platform and evaluating AI tools across the software development lifecycle. Before that, at IIT Mandi's Centre for AI & Robotics, I fine-tuned Gemma and Llama models on Srila Prabhupada's books and recorded conversations, then added RAG so every answer cites its source.
+I'm a **Software Engineer at [Global Payments](https://globalpayments.com)**, delivering business applications on the Microsoft Power Platform and evaluating AI tools across the software development lifecycle. Before that, at IIT Mandi's Centre for AI & Robotics, I fine-tuned Gemma 2 9B and Llama 3 8B on Srila Prabhupada's books and recorded conversations, then added RAG so every answer cites its source.
 
 > [!NOTE]
 > **Now:** building Power Platform applications and testing AI tools at Global Payments. On the side I'm shipping small, opinionated products like [VimLearn](https://github.com/devkartikrathi/vimlearn), [Chronos](https://github.com/devkartikrathi/time-tracker) and [Reimagining Delhi](https://github.com/devkartikrathi/DelhiGov).
@@ -60,7 +60,7 @@ I'm a **Software Engineer at [Global Payments](https://globalpayments.com)**, de
 
 <p align="center">
   <a href="https://github.com/devkartikrathi/code-assist"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-codeassist.svg"><img src="assets/light/card-codeassist.svg" width="49%" alt="Code Assist — a browser IDE on WebContainers with streaming AI edits"></picture></a>
-  <a href="https://github.com/devkartikrathi/ChatGita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-chatgita.svg"><img src="assets/light/card-chatgita.svg" width="49%" alt="ChatGita — Gemma 3 and Llama models fine-tuned on the Bhagavad Gita, grounded with RAG"></picture></a>
+  <a href="https://github.com/devkartikrathi/ChatGita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-chatgita.svg"><img src="assets/light/card-chatgita.svg" width="49%" alt="ChatGita — Gemma 2 9B and Llama 3 8B fine-tuned on Srila Prabhupada's books and conversations, grounded with RAG"></picture></a>
 </p>
 
 <details>
@@ -73,7 +73,7 @@ I'm a **Software Engineer at [Global Payments](https://globalpayments.com)**, de
 | **Reimagining Delhi** | Bilingual civic redesign on a hairline design system | [repo](https://github.com/devkartikrathi/DelhiGov) | — |
 | **Chronos** | 24-hour time tracker with a deterministic insight engine | [repo](https://github.com/devkartikrathi/time-tracker) | — |
 | **Code Assist** | Browser IDE on WebContainers, Claude-powered edits | [repo](https://github.com/devkartikrathi/code-assist) | — |
-| **ChatGita** | Gemma 3 and Llama fine-tuned on the Gita, grounded with RAG | [repo](https://github.com/devkartikrathi/ChatGita) | — |
+| **ChatGita** | Gemma 2 9B and Llama 3 8B fine-tuned on Prabhupada's books and talks, with RAG | [repo](https://github.com/devkartikrathi/ChatGita) | — |
 
 </details>
 

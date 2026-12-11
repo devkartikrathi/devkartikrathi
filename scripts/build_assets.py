@@ -35,9 +35,9 @@ TIMELINE = [
          tags="Power Apps · Power Automate · SharePoint · Java"),
     dict(date=("JUN 2024", "JUL 2024"), role="Research Intern",
          org="IIT Mandi  ·  Centre for AI & Robotics",
-         desc="Fine-tuned Gemma and Llama models on Srila Prabhupada's books and recorded "
-              "conversations so they answer in his voice, then added RAG so answers cite their sources.",
-         tags="Gemma · Llama · QLoRA · RAG"),
+         desc="Fine-tuned Gemma 2 9B and Llama 3 8B on Srila Prabhupada's books and recorded "
+              "conversations so they answer in his voice, then added RAG so answers cite sources.",
+         tags="Gemma 2 9B · Llama 3 8B · QLoRA · RAG"),
 ]
 
 EDUCATION = dict(
@@ -67,9 +67,9 @@ PROJECTS = [
               "Claude streams code generation and multi-file edits.",
          stack="React · WebContainers · Monaco · Vite"),
     dict(slug="chatgita", name="ChatGita", kind="FINE-TUNING · RAG", motif="sun",
-         desc="Fine-tuned Gemma 3 and Llama models on the Bhagavad Gita, then grounded them "
-              "with RAG over the verses, so answers come with transliteration and context.",
-         stack="Gemma 3 · Llama · Fine-tuning · RAG"),
+         desc="Fine-tuned Gemma 2 9B and Llama 3 8B on Srila Prabhupada's books and recorded "
+              "conversations, then added RAG so every answer cites its source.",
+         stack="Gemma 2 · Llama 3 · QLoRA · RAG"),
 ]
 
 TOOLKIT = [
