@@ -8,13 +8,13 @@
 
 <div align="center">
 
-<a href="https://kartik-rathi.site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg"><img src="assets/light/header.svg" width="100%" alt="Kartik Rathi — Software Engineer, AI/ML Systems. Building production RAG and multi-agent systems."></picture></a>
+<a href="https://krathi.site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg"><img src="assets/light/header.svg" width="100%" alt="Kartik Rathi — Software Engineer. Building scalable applications, with AI only where it's needed."></picture></a>
 
 <br/><br/>
 
 <p>
   <a href="https://linkedin.com/in/devkartikrathi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-linkedin.svg"><img src="assets/light/btn-linkedin.svg" height="40" alt="LinkedIn"></picture></a>
-  <a href="https://kartik-rathi.site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-portfolio.svg"><img src="assets/light/btn-portfolio.svg" height="40" alt="Portfolio"></picture></a>
+  <a href="https://krathi.site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-portfolio.svg"><img src="assets/light/btn-portfolio.svg" height="40" alt="Portfolio"></picture></a>
   <a href="mailto:devkartikrathi@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-email.svg"><img src="assets/light/btn-email.svg" height="40" alt="Email"></picture></a>
   <a href="https://x.com/devkartikrathi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-x.svg"><img src="assets/light/btn-x.svg" height="40" alt="X / Twitter"></picture></a>
   <a href="https://cal.com/devkartikrathi/30min"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-call.svg"><img src="assets/light/btn-call.svg" height="40" alt="Book a 30-minute call"></picture></a>
@@ -26,18 +26,18 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/section-01.svg"><img src="assets/light/section-01.svg" width="100%" alt="§01 Index — who I am"></picture>
 
-I build LLM systems that hold up in production: retrieval that cites its sources, agents that finish the job, and pipelines with latency and error budgets that someone actually watches.
+I build applications that scale, and I add AI only where it actually solves the problem.
 
-I'm a **Software Engineer at [Global Payments](https://globalpayments.com)**. Before that I researched LLM-based Sanskrit-to-English translation at IIT Mandi's Center for AI & Robotics. Ask me about RAG architecture, evaluation, FastAPI, agent orchestration, or system design.
+I'm a **Software Engineer at [Global Payments](https://globalpayments.com)**, delivering business applications on the Microsoft Power Platform and evaluating AI tools across the software development lifecycle. Before that, at IIT Mandi's Centre for AI & Robotics, I fine-tuned Gemma and Llama models on Srila Prabhupada's books and recorded conversations, then added RAG so every answer cites its source.
 
 > [!NOTE]
-> **Now:** automating team operations at Global Payments, turning tracking, reporting and comms into reusable workflows. On the side I'm shipping small, opinionated products like [VimLearn](https://github.com/devkartikrathi/vimlearn), [Chronos](https://github.com/devkartikrathi/time-tracker) and [Reimagining Delhi](https://github.com/devkartikrathi/DelhiGov).
+> **Now:** building Power Platform applications and testing AI tools at Global Payments. On the side I'm shipping small, opinionated products like [VimLearn](https://github.com/devkartikrathi/vimlearn), [Chronos](https://github.com/devkartikrathi/time-tracker) and [Reimagining Delhi](https://github.com/devkartikrathi/DelhiGov).
 
 <br/>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/section-02.svg"><img src="assets/light/section-02.svg" width="100%" alt="§02 Record — where I've worked"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/timeline.svg"><img src="assets/light/timeline.svg" width="100%" alt="Experience: Software Engineer at Global Payments (Feb 2026 to present); Research Intern, LLM and NLP at IIT Mandi (Jun to Jul 2024)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/timeline.svg"><img src="assets/light/timeline.svg" width="100%" alt="Experience: Software Engineer at Global Payments (Feb 2026 to present); Research Intern at IIT Mandi (Jun to Jul 2024)"></picture>
 
 <br/>
 
@@ -72,7 +72,7 @@ I'm a **Software Engineer at [Global Payments](https://globalpayments.com)**. Be
 | **VimLearn** | 52-lesson Vim course in a hand-built modal editor | [repo](https://github.com/devkartikrathi/vimlearn) | — |
 | **Reimagining Delhi** | Bilingual civic redesign on a hairline design system | [repo](https://github.com/devkartikrathi/DelhiGov) | — |
 | **Chronos** | 24-hour time tracker with a deterministic insight engine | [repo](https://github.com/devkartikrathi/time-tracker) | — |
-| **Code Assist** | Browser IDE on WebContainers, Claude-powered edits | [repo](https://github.com/devkartikrathi/code-assist) | [demo](https://code-assist.kartik-rathi.site) |
+| **Code Assist** | Browser IDE on WebContainers, Claude-powered edits | [repo](https://github.com/devkartikrathi/code-assist) | — |
 | **ChatGita** | Gemma 3 and Llama fine-tuned on the Gita, grounded with RAG | [repo](https://github.com/devkartikrathi/ChatGita) | — |
 
 </details>
@@ -97,7 +97,7 @@ I'm a **Software Engineer at [Global Payments](https://globalpayments.com)**. Be
 
 <p>
   <a href="https://linkedin.com/in/devkartikrathi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-linkedin.svg"><img src="assets/light/btn-linkedin.svg" height="40" alt="LinkedIn"></picture></a>
-  <a href="https://kartik-rathi.site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-portfolio.svg"><img src="assets/light/btn-portfolio.svg" height="40" alt="Portfolio"></picture></a>
+  <a href="https://krathi.site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-portfolio.svg"><img src="assets/light/btn-portfolio.svg" height="40" alt="Portfolio"></picture></a>
   <a href="mailto:devkartikrathi@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-email.svg"><img src="assets/light/btn-email.svg" height="40" alt="Email"></picture></a>
   <a href="https://x.com/devkartikrathi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-x.svg"><img src="assets/light/btn-x.svg" height="40" alt="X / Twitter"></picture></a>
   <a href="https://cal.com/devkartikrathi/30min"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-call.svg"><img src="assets/light/btn-call.svg" height="40" alt="Book a 30-minute call"></picture></a>

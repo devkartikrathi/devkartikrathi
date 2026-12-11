@@ -13,16 +13,16 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets")
 
 # ── CONTENT ────────────────────────────────────────────────────────────────
 NAME = "Kartik Rathi"
-ROLE_LINE = "Software Engineer — AI/ML Systems"
+ROLE_LINE = "Software Engineer — Scalable apps, applied AI"
 TAGLINES = [
-    "Building production RAG & multi-agent systems.",
-    "Turning LLMs into reliable, shipped software.",
-    "Measuring everything: RAGAS, P95, error budgets.",
+    "Building applications that scale.",
+    "Adding AI only where it's needed.",
+    "Fine-tuning and grounding open LLMs.",
 ]
 SPEC = [
     ("ROLE", "Software Engineer"),
     ("BASE", "Global Payments, Pune"),
-    ("FOCUS", "RAG · Agents · LLM infra"),
+    ("FOCUS", "Scalable apps · Applied AI"),
     ("PREV", "Research, IIT Mandi"),
     ("STATUS", "Open to collaborations"),
 ]
@@ -30,15 +30,14 @@ SPEC = [
 TIMELINE = [
     dict(date=("FEB 2026", "PRESENT"), role="Software Engineer",
          org="Global Payments  ·  Pune, India", current=True,
-         desc="Engineering in Java and Python on payments software. Also building internal "
-              "automation that turns team tracking, reporting and comms into reusable, "
-              "configurable workflows other teams can adopt.",
-         tags="Java · Python · Workflow automation"),
-    dict(date=("JUN 2024", "JUL 2024"), role="Research Intern, LLM & NLP",
-         org="IIT Mandi  ·  Center for AI & Robotics",
-         desc="Fine-tuned transformer models for Sanskrit-to-English translation and explored "
-              "RAG architectures for knowledge-augmented question answering.",
-         tags="PyTorch · Hugging Face · NLP · RAG"),
+         desc="Delivering business applications on the Microsoft Power Platform, designing the "
+              "workflows behind them, and evaluating AI tools for cost and fit across the SDLC.",
+         tags="Power Apps · Power Automate · SharePoint · Java"),
+    dict(date=("JUN 2024", "JUL 2024"), role="Research Intern",
+         org="IIT Mandi  ·  Centre for AI & Robotics",
+         desc="Fine-tuned Gemma and Llama models on Srila Prabhupada's books and recorded "
+              "conversations so they answer in his voice, then added RAG so answers cite their sources.",
+         tags="Gemma · Llama · QLoRA · RAG"),
 ]
 
 EDUCATION = dict(
