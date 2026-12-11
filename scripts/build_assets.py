@@ -30,9 +30,9 @@ SPEC = [
 TIMELINE = [
     dict(date=("FEB 2026", "PRESENT"), role="Software Engineer",
          org="Global Payments  ·  Pune, India", current=True,
-         desc="Delivering business applications on the Microsoft Power Platform, designing the "
-              "workflows behind them, and evaluating AI tools for cost and fit across the SDLC.",
-         tags="Power Apps · Power Automate · SharePoint · Java"),
+         desc="Building business applications on the Microsoft Power Platform, plus security fixes "
+              "and a JDK migration on a Java Spring Boot service. Evaluating AI tools across the SDLC.",
+         tags="Power Apps · Power Automate · SharePoint · Java · Spring Boot"),
     dict(date=("JUN 2024", "JUL 2024"), role="Research Intern",
          org="IIT Mandi  ·  Centre for AI & Robotics",
          desc="Fine-tuned Gemma 2 9B and Llama 3 8B on Srila Prabhupada's books and recorded "
